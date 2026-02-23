@@ -1,0 +1,19 @@
+[project]
+name = "google-adk-skill"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "MothTheWizerd",email = "motielmakyes@gmail.com"}
+]
+requires-python = ">=3.11, <4.0"
+dependencies = [
+    "google-adk (>=1.25.1,<2.0.0)",
+    "litellm (>=1.81.14,<2.0.0)",
+    "rich (>=14.3.3,<15.0.0)",
+    "fal-client (>=0.13.1,<0.14.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
